@@ -17,14 +17,14 @@ const Education = () => {
       degree: "B.Tech Computer Science & Engineering",
       institution: "KIIT University",
       duration: "2022 - 2026",
-      grade: "CGPA: 8.5/10",
+      grade: "CGPA: 8.20/10",
       description: "Comprehensive study of computer science fundamentals, programming languages, data structures, algorithms, and software engineering principles.",
       achievements: [
         // "Dean's List for 3 consecutive semesters",
         "Led a team of 5 in final year project",
         "Published research paper on Machine Learning"
       ],
-      skills: ["Data Structures", "Algorithms", "OOP", "Database Systems", "Operating Systems", "Software Engineering"]
+      skills: ["Data Structures", "Algorithms", "OOP", "DBMS", "OS", "IoT","AI/ML","Software Engineering"]
     },
     {
       id: 2,

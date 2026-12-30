@@ -20,17 +20,20 @@ function App() {
 
   useEffect(() => {
     AOS.init({
-      duration: 1000,
+      duration: 500,
       offset: 100,
       easing: 'ease-in-out',
-      once: false,
-      mirror: true
+      once: true,
+      mirror: false,
+      disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches
     });
-    
-    // Simulate loading
-    setTimeout(() => {
+
+    // Keep the loader brief instead of delaying the entire app for two seconds.
+    const loaderTimer = setTimeout(() => {
       setLoading(false);
-    }, 2000);
+    }, 250);
+
+    return () => clearTimeout(loaderTimer);
   }, []);
 
   if (loading) {
@@ -54,7 +57,7 @@ function App() {
       <Education />
       <Projects />
       <Certifications />
-      {/* <Experience /> */}
+      <Experience />
       <Skills />
       <Contact />
       <Footer />

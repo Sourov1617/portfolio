@@ -99,7 +99,7 @@ const Header = () => {
             whileTap={{ scale: 0.95 }}
           >
             <span className="logo-text holographic-text">PORTFOLIO</span>
-            <div className="logo-subtitle">2025</div>
+            <div className="logo-subtitle">2027</div>
           </motion.div>
 
           <nav className={`nav ${mobileMenuOpen ? 'mobile-open' : ''}`}>

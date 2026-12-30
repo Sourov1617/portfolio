@@ -10,29 +10,29 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: "Software Engineering Intern",
-      company: "Tech Innovations Inc.",
-      duration: "June 2024 - August 2024",
+      title: "Software Engineering ",
+      company: "Nextwinz Digital Service Company Limited",
+      duration: "February 2026 - October 2026",
       description: "Developed full-stack web applications using React and Node.js. Collaborated with senior developers on scalable microservices architecture.",
       technologies: ["React", "Node.js", "MongoDB", "Docker"],
       image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
     },
     {
-      title: "Web Developer",
-      company: "StartupXYZ",
-      duration: "January 2024 - May 2024",
+      title: "Research Internship",
+      company: "IIT Roorkee",
+      duration: "June 2026 - July 2026",
       description: "Built responsive web applications and implemented modern UI/UX designs. Optimized application performance and user experience.",
       technologies: ["JavaScript", "Vue.js", "PostgreSQL", "AWS"],
       image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
-    },
-    {
-      title: "Freelance Developer",
-      company: "Various Clients",
-      duration: "2023 - Present",
-      description: "Delivered custom web solutions for small businesses and startups. Managed projects from conception to deployment.",
-      technologies: ["React", "Python", "Django", "MySQL"],
-      image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
     }
+    // {
+    //   title: "Freelance Developer",
+    //   company: "Various Clients",
+    //   duration: "2023 - Present",
+    //   description: "Delivered custom web solutions for small businesses and startups. Managed projects from conception to deployment.",
+    //   technologies: ["React", "Python", "Django", "MySQL"],
+    //   image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+    // }
   ];
 
   return (
