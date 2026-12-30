@@ -7,30 +7,25 @@ const ParticleBackground = () => {
     await loadFull(engine);
   }, []);
 
-  const particlesLoaded = useCallback(async (container) => {
-    console.log(container);
-  }, []);
-
   return (
     <Particles
       id="tsparticles"
       init={particlesInit}
-      loaded={particlesLoaded}
       options={{
         background: {
           color: {
             value: "transparent",
           },
         },
-        fpsLimit: 120,
+        fpsLimit: 60,
         interactivity: {
           events: {
             onClick: {
-              enable: true,
+              enable: false,
               mode: "push",
             },
             onHover: {
-              enable: true,
+              enable: false,
               mode: "repulse",
             },
             resize: true,
@@ -51,13 +46,13 @@ const ParticleBackground = () => {
           },
           links: {
             color: "#00ffff",
-            distance: 150,
+            distance: 110,
             enable: true,
             opacity: 0.3,
             width: 1,
           },
           collisions: {
-            enable: true,
+            enable: false,
           },
           move: {
             direction: "none",
@@ -74,21 +69,9 @@ const ParticleBackground = () => {
               enable: true,
               area: 800,
             },
-            value: 80,
+            value: 40,
           },
-          opacity: {
-            value: 0.5,
-            random: {
-              enable: true,
-              minimumValue: 0.1,
-            },
-            animation: {
-              enable: true,
-              speed: 3,
-              minimumValue: 0.1,
-              sync: false,
-            },
-          },
+          opacity: { value: 0.45 },
           shape: {
             type: ["circle", "triangle", "polygon"],
             options: {
@@ -97,15 +80,7 @@ const ParticleBackground = () => {
               },
             },
           },
-          size: {
-            value: { min: 1, max: 5 },
-            animation: {
-              enable: true,
-              speed: 20,
-              minimumValue: 0.1,
-              sync: false,
-            },
-          },
+          size: { value: { min: 1, max: 4 } },
         },
         detectRetina: true,
         fullScreen: {

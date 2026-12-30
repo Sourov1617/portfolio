@@ -164,14 +164,14 @@ const About = () => {
             </div>
             <div className="research-content">
               <p className="research-intro">
-                Active contributor to academic research with <strong>8 conference papers</strong> (2 published in IEEE) 
-                and <strong>1 journal paper</strong> currently in progress.
+                Active contributor to academic research with <strong>10 conference papers</strong> (7 published in IEEE) 
+                and <strong>1 journal paper</strong> Under review in Spinnger Nature.
               </p>
               <div className="research-stats">
                 <div className="research-stat-item">
-                  <div className="stat-number">8</div>
+                  <div className="stat-number">10</div>
                   <div className="stat-label">Conference Papers</div>
-                  <div className="stat-note">(2 in IEEE)</div>
+                  <div className="stat-note">(7 in IEEE)</div>
                 </div>
                 <div className="research-divider"></div>
                 <div className="research-stat-item">

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
+// import { useInView } from 'react-intersection-observer';
 import './Projects.css';
 
 const Projects = () => {
@@ -95,6 +95,48 @@ const Projects = () => {
       status: "completed",
       duration: "2 months"
     },
+    {
+      id: 8,
+      title: "Sleep Monitoring System",
+      category: "iot",
+      description: "Non-invasive sensor system for tracking sleep patterns and helping identify changes in sleep quality.",
+      fullDescription: "An IoT-based sleep monitoring system that gathers non-invasive sensor data to track sleep patterns, movement, and environmental conditions. The collected data is presented in a clear dashboard to help users understand sleep quality over time.",
+      image: "https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=800&q=80",
+      technologies: ["IoT", "ESP32", "Non-invasive Sensors", "Arduino", "Cloud Dashboard"],
+      features: ["Non-invasive sleep tracking", "Sleep-pattern analysis", "Environmental monitoring", "Wireless data collection", "Dashboard reporting"],
+      liveUrl: "#",
+      githubUrl: "#",
+      status: "completed",
+      duration: "IoT project"
+    },
+    {
+      id: 9,
+      title: "Diabetes Detection System",
+      category: "iot",
+      description: "Non-invasive sensor-based IoT system designed to support diabetes screening and monitoring.",
+      fullDescription: "A non-invasive IoT healthcare prototype that collects relevant sensor readings and presents them for diabetes risk screening and monitoring. The system focuses on convenient data acquisition, trend visibility, and secure remote access to readings.",
+      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+      technologies: ["IoT", "ESP32", "Non-invasive Sensors", "Embedded C", "Cloud Dashboard"],
+      features: ["Non-invasive data collection", "Sensor-based screening support", "Real-time readings", "Remote monitoring", "Trend dashboard"],
+      liveUrl: "#",
+      githubUrl: "#",
+      status: "completed",
+      duration: "IoT project"
+    },
+    {
+      id: 10,
+      title: "Obstacle Detection System",
+      category: "iot",
+      description: "Real-time obstacle detection system that uses sensors to alert users to nearby objects.",
+      fullDescription: "An IoT obstacle detection system that uses distance sensors to identify objects in the device's path and deliver immediate alerts. It is designed as a responsive embedded system for safer navigation and awareness.",
+      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80",
+      technologies: ["IoT", "Arduino", "Ultrasonic Sensor", "ESP32", "Embedded C"],
+      features: ["Real-time obstacle sensing", "Distance measurement", "Instant user alerts", "Compact embedded design", "Wireless monitoring"],
+      liveUrl: "#",
+      githubUrl: "#",
+      status: "completed",
+      duration: "IoT project"
+    },
     // {
     //   id: 3,
     //   title: "Blockchain Voting System",
@@ -182,6 +224,7 @@ const Projects = () => {
     { id: 'ai', label: 'AI/ML', icon: '🤖' },
     { id: 'web', label: 'Web Development', icon: '🌐' },
     { id: 'mobile', label: 'Mobile Apps', icon: '📱' },
+    { id: 'iot', label: 'IoT', icon: '📡' },
     // { id: 'blockchain', label: 'Blockchain', icon: '⛓️' },
     // { id: 'devops', label: 'DevOps', icon: '☁️' }
   ];
@@ -195,8 +238,8 @@ const Projects = () => {
     visible: {
       opacity: 1,
       transition: {
-        delayChildren: 0.3,
-        staggerChildren: 0.1
+        delayChildren: 0.1,
+        staggerChildren: 0.05
       }
     }
   };
@@ -207,7 +250,7 @@ const Projects = () => {
       y: 0,
       opacity: 1,
       transition: {
-        duration: 0.8,
+        duration: 0.35,
         ease: "easeOut"
       }
     }
